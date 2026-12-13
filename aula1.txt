@@ -1,2 +1,3 @@
 Aula 1 - Git é muito legal e ajuda demais
  o objetivo da aula 1 é apresentar o git e suas funcionalidades
+essa versão foi editada no github
